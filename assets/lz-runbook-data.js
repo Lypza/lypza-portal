@@ -9,7 +9,7 @@ domains:{
   work:['Interview 3 to 5 team members per project','Workflow as practised against workflow as designed','Standards and how they are enforced: BEP, ISO 19650, LOD, QA/QC','Fit of model data to cost, coordination and handover decisions'],
   outputs:['Three-lens score','90-minute read-out','90-day roadmap'],
   build:'Updated standards, workflow changes and quality gates'},
- GRC:{name:'Cyber GRC',path:'Cyber GRC & Compliance',offer:'Cyber GRC Readiness Assessment',weeks:'4 weeks',c:'#c98bd0',
+ GRC:{name:'GRC',path:'GRC & Compliance',offer:'GRC Readiness Assessment',weeks:'4 weeks',c:'#c98bd0',
   discovery:['Which framework applies: NIST CSF 2.0 or ISO/IEC 27001?','Which audit or regulatory date drives the work?'],
   evidence:['Current policies and procedures','Existing audit evidence','Named control owners across IT, security, legal and operations'],
   work:['Control inventory against one framework','Interviews with control owners','Severity and likelihood-by-impact rating for every gap','Evidence needed to close each gap'],

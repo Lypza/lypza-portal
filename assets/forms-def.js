@@ -26,12 +26,12 @@
   }
 
   var YES_NO = ['Yes', 'No'];
-  var DOMAIN_LABELS = ['Design and digital delivery', 'Cyber GRC', 'Data and responsible AI'];
+  var DOMAIN_LABELS = ['Design and digital delivery', 'GRC', 'Data and responsible AI'];
   var STATE = ['On track', 'At risk', 'Off track'];
 
   window.LZ_DOMAINS = [
     { code: 'DDD', label: 'Design and digital delivery' },
-    { code: 'GRC', label: 'Cyber GRC' },
+    { code: 'GRC', label: 'GRC' },
     { code: 'DRA', label: 'Data and responsible AI' },
     { code: 'TRN', label: 'Training (no single domain)' },
     { code: 'ADV', label: 'Executive advisory (no single domain)' }
@@ -64,7 +64,7 @@
         { title: '3. Service line', note: 'Tick the line that fits best. The discovery call confirms it.', fields: [
           { id: 'service_line', label: 'Service line', type: 'radio', options: [
             'AEC Data & Digital Twins (AEC Data Workflow-Fit Assessment, 6 weeks)',
-            'Cyber GRC (Cyber GRC Readiness Assessment, 4 weeks)',
+            'GRC (GRC Readiness Assessment, 4 weeks)',
             'Data & Responsible AI (Data Fitness Assessment, 4 weeks, or DCAMM Accountability Review, 8 weeks)',
             'Training (1-day intensive or 5-day cohort)',
             'Executive Advisory (Monthly retainer, 3-month minimum)'
@@ -104,7 +104,7 @@
             { id: 'name', label: 'Name', type: 'text' },
             { id: 'role', label: 'Role', type: 'text' }
           ] },
-          { id: 'domain', label: 'Domain', type: 'select', options: ['Digital delivery and AEC data', 'Cyber GRC', 'Data and responsible AI'] }
+          { id: 'domain', label: 'Domain', type: 'select', options: ['Digital delivery and AEC data', 'GRC', 'Data and responsible AI'] }
         ] },
         { title: '2. Current state', fields: [
           { id: 'workflow_today', label: 'Describe the workflow or system as it runs today.', type: 'textarea' },
@@ -117,9 +117,9 @@
           { id: 'ddd_standards', label: 'Digital delivery and AEC data: Which model, document and data standards do project teams follow?', type: 'textarea' },
           { id: 'ddd_handovers', label: 'Digital delivery and AEC data: Where do handovers between design, construction and operations lose data?', type: 'textarea' },
           { id: 'ddd_record_of_truth', label: 'Digital delivery and AEC data: Which tools hold the asset record of truth?', type: 'textarea' },
-          { id: 'grc_driver', label: 'Cyber GRC: Which framework or customer demand drives the work (NIST CSF 2.0, ISO 27001, SOC 2)?', type: 'textarea' },
-          { id: 'grc_existing', label: 'Cyber GRC: Which policies, risk register and evidence exist today?', type: 'textarea' },
-          { id: 'grc_next_audit', label: 'Cyber GRC: When is the next audit, renewal or customer questionnaire due?', type: 'textarea' },
+          { id: 'grc_driver', label: 'GRC: Which framework or customer demand drives the work (NIST CSF 2.0, ISO 27001, SOC 2)?', type: 'textarea' },
+          { id: 'grc_existing', label: 'GRC: Which policies, risk register and evidence exist today?', type: 'textarea' },
+          { id: 'grc_next_audit', label: 'GRC: When is the next audit, renewal or customer questionnaire due?', type: 'textarea' },
           { id: 'dra_decisions', label: 'Data and responsible AI: Which decisions rely on data or model output today?', type: 'textarea' },
           { id: 'dra_signoff', label: 'Data and responsible AI: Who signs off on a model before it reaches people?', type: 'textarea' },
           { id: 'dra_quality', label: 'Data and responsible AI: Where do data quality issues show up first?', type: 'textarea' }

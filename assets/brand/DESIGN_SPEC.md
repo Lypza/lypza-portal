@@ -96,7 +96,7 @@ Fill `#111417`, border white @ 8%, left bar 2.25 pt `#9e5539`, radii 12/0/12/12 
   horizontal (0,0.5H)→(W,0.5H) white @ 4%; (0.637W,1H)→(1.0W,0.083H) white @ 5%.
 - LEFT signature row: circle mark image 42 × 42 pt (56 px), 12 pt gap, then text:
   "Best regards," (Poppins 9.75 pt, muted) / "Frederick Ainoo, PhD" (Poppins 600, 11.25 pt, ink) /
-  "LYPZA LLC" (11.25 pt ink) / "Design, data, cyber and AI governance, and training" (9.4 pt muted). Line height 1.6.
+  "LYPZA LLC" (11.25 pt ink) / "Design, data, GRC and AI governance, and training" (9.4 pt muted). Line height 1.6.
 - RIGHT, right aligned, mono 9 pt, lh 1.9, `#c27152`: lypza.com / Client portal / office@lypza.com.
 - Legal row 15 pt below, 0.75 pt hairline above (9 pt gap): left "[CLIENT] · CONFIDENTIAL",
   right "06 STATUS REPORT · PAGE [N]" (mono 8.25 pt caps, `#6f7a82`).

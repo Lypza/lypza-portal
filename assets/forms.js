@@ -343,7 +343,7 @@ async function buildPdf(rec,f){
   text('Best regards,',sx,sy-10,F.r,9.75,C.muted);
   text(PREPARER,sx,sy-25,F.b,11.25,C.ink);
   text('LYPZA LLC',sx,sy-39,F.r,11.25,C.ink);
-  text('Design, data, cyber and AI governance, and training',sx,sy-53,F.r,9.4,C.muted);
+  text('Design, data, GRC and AI governance, and training',sx,sy-53,F.r,9.4,C.muted);
   ['lypza.com','Client portal','office@lypza.com'].forEach(function(t,k){text(t,W-M-F.mono.widthOfTextAtSize(t,9),sy-10-k*14,F.mono,9,C.link);});
 
   // legal row on every page
