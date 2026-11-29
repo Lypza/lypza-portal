@@ -28,7 +28,7 @@ Source: Design canvas "engagement kit" v6 (artboards `project/*.dc.html`), plus
 | Blue | `#33507a` |
 | Hairline | white @ 8% (≈ `#1e2123` on bg) |
 | Table row rule | white @ 6% |
-| Logo chip | `#f1f1f1` |
+| Logo chip | `#bfb8ad` |
 
 ## Fonts
 Poppins (400/500/600/700) for text; Geist Mono for eyebrow/labels/ids (header/footer
@@ -58,7 +58,7 @@ comma, else the last word (two if short). Head in ink, tail in `#c27152`.
 - Inner padding: 21 pt top, 54 pt sides, 19.5 pt bottom.
 - Row 1 (vertically centred): LEFT wordmark chip; RIGHT doc-id, right aligned
   (line 1 section e.g. "03 · DELIVERY" in `#c27152`, line 2 "06 STATUS REPORT" in muted; 4.5 pt between).
-- Chip: rounded rect r 4.5 pt, fill `#f1f1f1`, padding 4.5 pt v / 7.5 pt h, wordmark image height 19.5 pt
+- Chip: rounded rect r 4.5 pt, fill `#bfb8ad`, padding 4.5 pt v / 7.5 pt h, wordmark image height 19.5 pt
   (26 px; width by aspect 600:106 ≈ 110 pt) → chip ≈ 125 × 28.5 pt, at x 54 pt.
 - Row 2, 10.5 pt below: "[CLIENT] · [ENGAGEMENT ID] · REV [X.Y] · [DATE]", mono 9 pt, tracking 0.14 em, muted.
 - Angled geometry (stroke 0.75 pt, no fill), in band coords as fractions (x of page width W, y of band height H, from top):
@@ -104,5 +104,5 @@ Fill `#111417`, border white @ 8%, left bar 2.25 pt `#9e5539`, radii 12/0/12/12 
 - Pre-footer tagline (in body): "LYPZA · lypza.com · Design, data, security, AI and training for organizations that build and govern." mono 8.25 pt muted, hairline above.
 
 ## Logos
-- `lypza-wordmark.png` 600 × 106 px, black letters on a light ground (opaque) — always on the `#f1f1f1` chip.
+- `lypza-wordmark.png` 600 × 106 px, black letters on a muted stone ground (opaque, whites toned to `#bfb8ad`) — always on the `#bfb8ad` chip.
 - `lypza-mark.png` 196 × 196 px, RGBA circle — draw at 42 pt.

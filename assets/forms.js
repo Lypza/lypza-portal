@@ -267,7 +267,7 @@ async function buildPdf(rec,f){
   gradRule(0,top-2.25,W,2.25);
   line(0,top-HB,W,top-HB,C.white,.08);
   var chipH=19.5+9,chipW=110+15,chipY=top-21-chipH;
-  rrect(M,chipY,chipW,chipH,4.5,'#f1f1f1');
+  rrect(M,chipY,chipW,chipH,4.5,'#bfb8ad');
   page.drawImage(wm,{x:M+7.5,y:chipY+4.5,width:110,height:19.5});
   var sec=clean(f.num+' \u00b7 '+(f.short||f.title)).toUpperCase(),dn=clean(rec.title);
   text(sec,W-M-F.mono.widthOfTextAtSize(sec,9),chipY+chipH-9,F.mono,9,C.link);
