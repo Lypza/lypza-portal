@@ -183,7 +183,7 @@ async function download(b){
 }
 
 /* ---------- Operator panel ---------- */
-var TABS=[['overview','Overview'],['engagements','Engagements'],['people','People'],['activity','Activity'],['client','Client view']];
+var TABS=[['overview','Overview'],['engagements','Engagements'],['people','People'],['activity','Activity'],['client','Client view'],['forms','Forms']];
 var EVENTS={'session.start':'Signed in','session.ping':'Active','engagement.view':'Viewed engagement','document.link':'Downloaded',
   'signout':'Signed out','mfa.enrolled':'Turned on app code','member.invite':'Invited','member.add':'Access added',
   'member.remove':'Access removed','member.update':'Role changed','engagement.add':'Engagement created',
@@ -235,6 +235,7 @@ function draw(){
   else if(S.tab==='engagements')paneEngagements(pane);
   else if(S.tab==='people')panePeople(pane);
   else if(S.tab==='activity')paneActivity(pane);
+  else if(S.tab==='forms'&&window.LZForms)LZForms.pane(pane,{sb:sb,db:db});
   else showHome(true,pane);
 }
 function flash(t,ok){S.msg={t:t,ok:ok!==false};}
