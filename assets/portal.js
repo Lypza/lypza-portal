@@ -46,7 +46,7 @@ function showEmail(){
     '<form class="lzp-card" id="f"><label for="lzp-email">Email</label>'+
     '<input id="lzp-email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required>'+
     '<button class="lzp-btn" type="submit">Send code</button></form>'+
-    '<p class="lzp-muted">No invitation yet? <a href="https://lypza.com/contact" style="color:#c27152">Start a conversation</a>.</p>');
+    '<p class="lzp-muted">No invitation yet? Every engagement starts with a free discovery call. <a href="https://lypza.as.me/" rel="noopener" style="color:#c27152">Start an engagement</a>.</p>');
   var f=document.getElementById('f');
   f.addEventListener('submit',async function(e){e.preventDefault();var b=f.querySelector('button');busy(b,true);
     email=f.querySelector('input').value.trim().toLowerCase();
@@ -166,6 +166,7 @@ async function showHome(op,into){
         (v.length>1?'<span class="lzp-older">Earlier: '+v.slice(1).map(function(o){return '<button class="lzp-link" data-doc="'+esc(o.id)+'" type="button">v'+esc(o.version)+'</button>';}).join('')+'</span>':'')+'</span>'+
         '<button class="lzp-link" style="margin:0" data-doc="'+esc(x.id)+'" type="button">Download</button></li>';}).join('')+'</ul>':'<p class="lzp-meta">No documents shared yet.</p>')+
       '</section>';});
+  h+='<div class="lzp-card tight"><h3>Your engagement <span class="hl">documents</span></h3><p class="lzp-meta" style="margin:0">Deliverables, status reports, change requests and acceptances arrive here, in this portal. LYPZA does not send engagement documents as email attachments. Each new version keeps the earlier ones beside it.</p></div>';
   h+='<p class="lzp-meta">Questions about an engagement? Reply to any email from LYPZA.</p>';
   box.innerHTML=h;
   var o=box.querySelector('#out');if(o)o.onclick=signOut;
