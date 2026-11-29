@@ -26,7 +26,7 @@ domains:{
 stages:[
  {id:'intake',n:'01',t:'Intake',when:'Day 0',docs:['01 Intake form'],who:'LYPZA',
   items:[{x:'Record contact, organization and the need'},{x:'Tick the lead practice domain and service path'},{x:'Note scope signals: size, dates, standards'},{x:'Book the free 30-minute discovery call'},{x:'Run the fit check',i:1}],
-  gate:{t:'Fit confirmed',pass:['The need sits inside one practice domain','Commercial or municipal organization'],passI:['No defense, federal or CMMC work'],fail:'Refer the client to a better-fit option and close the intake.'}},
+  gate:{t:'Fit confirmed',pass:['The need sits inside one practice domain'],passI:['Commercial or municipal organization','No defense, federal or CMMC work'],fail:'Refer the client to a better-fit option and close the intake.'}},
  {id:'discovery',n:'02',t:'Discovery call',when:'30 minutes, free',docs:['02 Discovery record'],who:'LYPZA and client',dk:'discovery',
   items:[{x:'Name the decision at stake, who owns it and when it lands'},{x:'Capture the current state'},{x:'Ask the domain questions'},{x:'Record success measures and constraints'},{x:'Recommend the lead domain and entry offer'}],
   gate:{t:'Path agreed',pass:['Client hears a clear yes, a clear no or a better-fit option','Both agree on the lead domain and entry offer'],fail:'No proposal. Point the client to the better fit.'}},

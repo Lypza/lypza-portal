@@ -27,7 +27,7 @@ var CSS='.lz-rb{color:#e8edef;font-family:Poppins,system-ui,sans-serif;position:
 '.lz-rb__loop{position:absolute;right:2%;top:-14px;font:400 11px "JetBrains Mono",monospace;color:#7d878c}'+
 '.lz-rb__panel{background:#111417;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:22px 20px 20px;animation:lzrbin .45s ease}'+
 '@keyframes lzrbin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}'+
-'.lz-rb__ph{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:0 0 16px}.lz-rb__ph h3{margin:0;font-size:20px;font-weight:600}'+
+'.lz-rb__ph{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:0 0 16px}.lz-rb__h{margin:0;font-size:20px;font-weight:600;line-height:1.3}'+
 '.lz-rb__ph span{font:400 12px "JetBrains Mono",monospace;color:#aab3b8}'+
 '.lz-rb__cols{display:grid;grid-template-columns:1.25fr 1fr 1.15fr;gap:22px}'+
 '.lz-rb__col h4{font:500 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#7d878c;margin:0 0 10px}'+
@@ -60,7 +60,7 @@ function mount(el,o){
   return h+li(L,'lz-rb__dom-l');}
  function panel(){var s=S[cur],g=s.gate,d=D.domains[dom];
   var pass=g.pass.concat(pub?[]:(g.passI||[]));
-  return '<div class="lz-rb__panel" role="tabpanel"><div class="lz-rb__ph"><h3>'+s.n+' · '+e(s.t)+'</h3><span>'+e(s.when)+' · '+e(s.who)+'</span></div>'+
+  return '<div class="lz-rb__panel" role="tabpanel"><div class="lz-rb__ph"><div class="lz-rb__h" role="heading" aria-level="3">'+s.n+' · '+e(s.t)+'</div><span>'+e(s.when)+' · '+e(s.who)+'</span></div>'+
   '<div class="lz-rb__cols"><div class="lz-rb__col"><h4>To do</h4>'+li(stageItems(s),'lz-rb__todo')+'</div>'+
   '<div class="lz-rb__col"><h4>'+e(d.name)+'</h4>'+domainBlock(s)+'<h4>Documents</h4>'+li(s.docs,'lz-rb__docs')+'</div>'+
   '<div class="lz-rb__col"><div class="lz-rb__gate"><h4>Gate '+s.n+' · '+e(g.t)+'</h4><ul>'+pass.map(function(x){return '<li>'+e(x)+'</li>';}).join('')+'</ul>'+
@@ -88,4 +88,6 @@ function mount(el,o){
  return {go:go,setDomain:function(k){dom=k;draw();}};
 }
 window.LZRunbook={mount:mount};
+function auto(){document.querySelectorAll('[data-lz-runbook]:not([data-rb-on])').forEach(function(n){n.setAttribute('data-rb-on','');mount(n,{mode:'public',domain:n.getAttribute('data-lz-runbook'),switcher:false});});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',auto);else auto();
 })();
