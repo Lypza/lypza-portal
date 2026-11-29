@@ -3,7 +3,7 @@
 var SB_URL='https://lbwmwvppwnfgzvzjmehg.supabase.co';
 var SB_KEY='sb_publishable_hPkr1ZxxnVYzqntlE8Vkow_grqfPlO2';
 var STEPS=[['discovery','Discovery'],['assessment','Assessment'],['program_build','Program build'],['advisory_retainer','Advisory']];
-var LINES=['AEC Data & Digital Twins','Cyber GRC & Compliance','Data & Responsible AI','Training & Curriculum','Executive Advisory'];
+var LINES=['AEC Data & Digital Twins','GRC & Compliance','Data & Responsible AI','Training & Curriculum','Executive Advisory'];
 var ROLES=[['sponsor','Sponsor'],['lead','Lead'],['reviewer','Reviewer']];
 var root=document.getElementById('lzp');
 var view=document.getElementById('lzp-view');
