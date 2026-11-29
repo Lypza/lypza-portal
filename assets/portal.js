@@ -235,7 +235,7 @@ function draw(){
   else if(S.tab==='engagements')paneEngagements(pane);
   else if(S.tab==='people')panePeople(pane);
   else if(S.tab==='activity')paneActivity(pane);
-  else if(S.tab==='forms'&&window.LZForms)LZForms.pane(pane,{sb:sb,db:db});
+  else if(S.tab==='forms'&&window.LZForms){pane.innerHTML='<div class="lzp-card"><h2>Engagement runbook</h2><p class="lzp-muted">Seven stages, six gates, three practice domains. Each form below belongs to the stage that names it.</p><div data-rb></div></div><div data-forms></div>';if(window.LZRunbook)LZRunbook.mount(pane.querySelector('[data-rb]'),{mode:'internal'});LZForms.pane(pane.querySelector('[data-forms]'),{sb:sb,db:db});}
   else showHome(true,pane);
 }
 function flash(t,ok){S.msg={t:t,ok:ok!==false};}

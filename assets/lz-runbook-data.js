@@ -1,0 +1,48 @@
+/* LYPZA engagement runbook: one source for the process map (portal, delivery kit, lypza.com).
+   Items marked i:1 are internal and never shown on the public site. */
+window.LZ_RUNBOOK={
+version:'1.0',effective:'2026-11-29',
+domains:{
+ DDD:{name:'Design and digital delivery',path:'AEC Data & Digital Twins',offer:'AEC Data Workflow-Fit Assessment',weeks:'6 weeks',c:'#cfa46a',
+  discovery:['Where do handovers between design, construction and operations lose data?','Which project decisions does model data feed: cost, coordination or handover?'],
+  evidence:['BIM Execution Plan and modelling standards','2 to 4 live projects, architecture, structural and MEP at minimum','Common data environment access','Handover requirements (COBie or IFC)'],
+  work:['Interview 3 to 5 team members per project','Workflow as practised against workflow as designed','Standards and how they are enforced: BEP, ISO 19650, LOD, QA/QC','Fit of model data to cost, coordination and handover decisions'],
+  outputs:['Three-lens score','90-minute read-out','90-day roadmap'],
+  build:'Updated standards, workflow changes and quality gates'},
+ GRC:{name:'Cyber GRC',path:'Cyber GRC & Compliance',offer:'Cyber GRC Readiness Assessment',weeks:'4 weeks',c:'#c98bd0',
+  discovery:['Which framework applies: NIST CSF 2.0 or ISO/IEC 27001?','Which audit or regulatory date drives the work?'],
+  evidence:['Current policies and procedures','Existing audit evidence','Named control owners across IT, security, legal and operations'],
+  work:['Control inventory against one framework','Interviews with control owners','Severity and likelihood-by-impact rating for every gap','Evidence needed to close each gap'],
+  outputs:['Living risk register with named owners','Control map and evidence-owner list','Read-out and 90-day remediation plan'],
+  build:'Policies, procedures and the evidence an auditor will ask for',
+  never:'GRC only: no penetration testing and no managed security operations'},
+ DRA:{name:'Data and responsible AI',path:'Data & Responsible AI',offer:'Data Fitness Diagnostic, then DCAMM',weeks:'4 weeks (DCAMM 8 weeks)',c:'#8fa9cf',
+  discovery:['Which decision context matters most?','Who signs off on a model before it reaches people?'],
+  evidence:['Data sources for the decision context','4 to 8 people who make or use the decision','For DCAMM: 2 to 4 AI-assisted decision systems ranked by regulatory exposure'],
+  work:['Task-Technology Fit assessment of one decision context','Score data on completeness, accuracy, consistency, currency, granularity and compliance','For DCAMM: inference accountability, decision boundary, evidence, recourse and audit trail'],
+  outputs:['Fitness scores','Read-out','90-day roadmap'],
+  build:'Data standards, decision documentation, recusal protocols and audit trails'}
+},
+stages:[
+ {id:'intake',n:'01',t:'Intake',when:'Day 0',docs:['01 Intake form'],who:'LYPZA',
+  items:[{x:'Record contact, organization and the need'},{x:'Tick the lead practice domain and service path'},{x:'Note scope signals: size, dates, standards'},{x:'Book the free 30-minute discovery call'},{x:'Run the fit check',i:1}],
+  gate:{t:'Fit confirmed',pass:['The need sits inside one practice domain','Commercial or municipal organization'],passI:['No defense, federal or CMMC work'],fail:'Refer the client to a better-fit option and close the intake.'}},
+ {id:'discovery',n:'02',t:'Discovery call',when:'30 minutes, free',docs:['02 Discovery record'],who:'LYPZA and client',dk:'discovery',
+  items:[{x:'Name the decision at stake, who owns it and when it lands'},{x:'Capture the current state'},{x:'Ask the domain questions'},{x:'Record success measures and constraints'},{x:'Recommend the lead domain and entry offer'}],
+  gate:{t:'Path agreed',pass:['Client hears a clear yes, a clear no or a better-fit option','Both agree on the lead domain and entry offer'],fail:'No proposal. Point the client to the better fit.'}},
+ {id:'proposal',n:'03',t:'Proposal and contract',when:'Proposal within 48 hours',docs:['03 Proposal and SOW','04 MSA and mutual NDA'],who:'Both parties sign',
+  items:[{x:'Write the problem, objectives and approach'},{x:'List deliverables, each with its acceptance test'},{x:'State scope in and out, and what the client provides'},{x:'Set fees and terms in the proposal only'},{x:'Record assumptions and risks'},{x:'Send the MSA and mutual NDA'}],
+  gate:{t:'Signed',pass:['SOW signed by both parties','MSA and NDA signed by both parties'],fail:'No work starts before both signatures.'}},
+ {id:'kickoff',n:'04',t:'Kickoff',when:'Week 1',docs:['05 Kickoff record','08 RAID log'],who:'LYPZA and client team',dk:'evidence',
+  items:[{x:'Confirm objectives and attendees'},{x:'Set the working rhythm: one status report each week'},{x:'Send access and evidence requests'},{x:'Date every milestone'},{x:'Open the RAID log with the first risks and decisions'},{x:'Invite the client to the private portal'}],
+  gate:{t:'Ready to deliver',pass:['Access and evidence granted','Milestones dated','Owners named for every request'],fail:'Log the blocker in the RAID log and move dates by change request.'}},
+ {id:'delivery',n:'05',t:'Assessment and delivery',when:'4 to 8 weeks',docs:['06 Status report','07 Change request','08 RAID log','09 Deliverable acceptance'],who:'LYPZA delivers, client accepts',dk:'work',
+  items:[{x:'Do the assessment work'},{x:'Send the weekly status report'},{x:'Keep the RAID log current'},{x:'Raise a change request before any out-of-scope work'},{x:'Post each deliverable in the portal'},{x:'Hold the read-out and hand over the 90-day roadmap'}],
+  gate:{t:'Accepted',pass:['Each deliverable meets its acceptance test','Client signs acceptance within five business days'],fail:'Fix and resubmit against the same acceptance test.'}},
+ {id:'closeout',n:'06',t:'Closeout',when:'Final week',docs:['10 Closeout report','11 Retrospective','12 Invoice cover'],who:'Both parties sign',dk:'outputs',
+  items:[{x:'Compare objectives with results'},{x:'List every deliverable and its acceptance'},{x:'Report budget and schedule'},{x:'Hand over open items'},{x:'Record the disposal date of client data'},{x:'Run the retrospective',i:1},{x:'Issue the final invoice'}],
+  gate:{t:'Closed',pass:['Closeout report signed','Client data disposal date recorded','Final invoice issued'],fail:'The engagement stays open until all three hold.'}},
+ {id:'continue',n:'07',t:'Program build or retainer',when:'After the read-out',docs:['03 New SOW or retainer SOW','06 Status report','12 Invoice cover'],who:'Client chooses',dk:'build',
+  items:[{x:'Program build: a new SOW for what the roadmap ranks first'},{x:'Fixed phases where scope is clear, else time and materials against a written estimate'},{x:'Advisory retainer: three-month minimum, then month to month'},{x:'One status report each month'}],
+  gate:{t:'Back to gate 03',pass:['Every new phase or retainer starts with a signed SOW'],fail:'Without a new SOW, the engagement ends at closeout.'}}
+]};
