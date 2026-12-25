@@ -19,7 +19,7 @@ domains:{
  DRA:{name:'Data and responsible AI',path:'Data & Responsible AI',offer:'Data Fitness Diagnostic, then DCAMM',weeks:'4 weeks (DCAMM 8 weeks)',c:'#8fa9cf',
   discovery:['Which decision context matters most?','Who signs off on a model before it reaches people?'],
   evidence:['Data sources for the decision context','4 to 8 people who make or use the decision','For DCAMM: 2 to 4 AI-assisted decision systems ranked by regulatory exposure'],
-  work:['Task-Technology Fit assessment of one decision context','Score data on completeness, accuracy, consistency, currency, granularity and compliance','For DCAMM: inference accountability, decision boundary, evidence, recourse and audit trail'],
+  work:['Task-Technology Fit assessment of one decision context','Score data on completeness, accuracy, consistency, currency, granularity and compliance','For DCAMM: input, process, output, accountability and institutional legitimacy'],
   outputs:['Fitness scores','Read-out','90-day roadmap'],
   build:'Data standards, decision documentation, recusal protocols and audit trails'}
 },
